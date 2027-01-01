@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Midas Studio | Luxury Hair &amp; Beauty Salon in Sector 14, Gurugram</title>
+  <meta
+    name="description"
+    content="Website concept for Midas Studio in Sector 14, Gurugram, Haryana. Featuring hair styling, haircuts, colouring, skincare, makeup, packages, Setmore booking placeholder, and WhatsApp enquiries."
+  />
+  <meta
+    name="keywords"
+    content="Midas Studio, Sector 14 Gurugram salon, luxury hair salon Gurugram, haircuts, hair colouring, skincare, makeup studio Haryana"
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#0B0A09",
+            charcoal: "#141210",
+            espresso: "#1D1A16",
+            ivory: "#F7F3EB",
+            beige: "#E8DEC8",
+            sand: "#CBBBA0",
+            champagne: "#D4AF6A",
+            "champagne-light": "#E7CB91",
+            "champagne-dark": "#A68443"
+          },
+          fontFamily: {
+            serif: ["Cormorant Garamond", "Georgia", "serif"],
+            sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"]
+          },
+          boxShadow: {
+            gold: "0 12px 36px -10px rgba(212, 175, 106, 0.24)",
+            panel: "0 20px 50px rgba(0, 0, 0, 0.45)"
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-obsidian: #0B0A09;
+      --bg-panel: #15120F;
+      --text-ivory: #F7F3EB;
+      --text-beige: #E8DEC8;
+      --accent-champagne: #D4AF6A;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      color: var(--text-ivory);
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: "Cormorant Garamond", Georgia, serif;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(120deg, #F3DFB5 0%, #D4AF6A 48%, #B38B45 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .champagne-border {
+      border-color: rgba(212, 175, 106, 0.28);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .media-zoom img {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .media-zoom:hover img {
+      transform: scale(1.05);
+    }
+
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s ease;
+    }
+
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-inner {
+      overflow: hidden;
+    }
+
+    .faq-icon {
+      transition: transform 0.3s ease;
+    }
+
+    .faq-item[data-open="true"] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    [contenteditable="true"]:focus {
+      outline: 1px dashed rgba(212, 175, 106, 0.85);
+      outline-offset: 4px;
+      border-radius: 4px;
+      background-color: rgba(212, 175, 106, 0.08);
+    }
+  </style>
+</head>
+<body class="selection:bg-champagne selection:text-obsidian antialiased">
+  <!-- Replaceable Setmore URL & Public Contact Constants -->
+  <script>
+    const MIDAS_CONFIG = {
+      brandName: "Midas Studio",
+      location: "Sector 14, Gurugram, Haryana, India",
+      whatsappNumber: "919810408816",
+      whatsappDisplay: "+91 98104 08816",
+      email: "midasstudio14@gmail.com",
+      // Replace with the verified Setmore booking URL before publishing
+      setmoreUrl: "REPLACE_WITH_VERIFIED_SETMORE_URL"
+    };
+  </script>
+
+  <!-- Sample Concept Banner -->
+  <div class="bg-espresso border-b champagne-border text-beige text-xs py-2 px-4 text-center">
+    <span class="text-champagne font-medium uppercase tracking-widest mr-2">Concept Preview</span>
+    <span>Website pitch for <strong>Midas Studio, Sector 14, Gurugram</strong> — sample descriptions, prices, packages &amp; replaceable media marked for owner review.</span>
+  </div>
+
+  <!-- Navigation -->
+  <header id="top" class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b champagne-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#top" class="flex flex-col leading-none group">
+        <span class="font-display text-2xl sm:text-3xl tracking-[0.14em] uppercase gold-gradient-text font-semibold">
+          Midas Studio
+        </span>
+        <span class="text-[10px] tracking-[0.28em] uppercase text-sand mt-1">
+          Sector 14 &bull; Gurugram
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-sm text-beige/90">
+        <a href="#about" class="hover:text-champagne transition">About</a>
+        <a href="#services" class="hover:text-champagne transition">Services</a>
+        <a href="#specialties" class="hover:text-champagne transition">Specialties</a>
+        <a href="#gallery" class="hover:text-champagne transition">Gallery</a>
+        <a href="#packages" class="hover:text-champagne transition">Packages</a>
+        <a href="#setmore" class="hover:text-champagne transition">Setmore</a>
+        <a href="#enquiry" class="hover:text-champagne transition">Book</a>
+        <a href="#faq" class="hover:text-champagne transition">FAQs</a>
+        <a href="#contact" class="hover:text-champagne transition">Contact</a>
+      </nav>
+
+      <div class="hidden sm:flex items-center gap-3">
+        <a
+          href="mailto:midasstudio14@gmail.com"
+          class="px-3.5 py-2 rounded-sm border champagne-border text-xs uppercase tracking-wider text-beige hover:border-champagne hover:text-champagne transition"
+        >
+          Email Us
+        </a>
+        <a
+          href="#enquiry"
+          class="px-5 py-2.5 rounded-sm bg-champagne text-obsidian text-xs font-semibold uppercase tracking-widest hover:bg-champagne-light transition shadow-gold"
+        >
+          Book Appointment
+        </a>
+      </div>
+
+      <button
+        id="mobileMenuBtn"
+        type="button"
+        aria-label="Toggle mobile navigation"
+        aria-expanded="false"
+        class="lg:hidden p-2 rounded border champagne-border text-champagne hover:bg-espresso transition"
+      >
+        <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-charcoal border-t champagne-border px-4 py-5 space-y-3">
+      <div class="grid grid-cols-2 gap-2 text-sm text-beige">
+        <a href="#about" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne">About</a>
+        <a href="#services" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne">Services</a>
+        <a href="#specialties" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne">Specialties</a>
+        <a href="#gallery" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne">Gallery</a>
+        <a href="#packages" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne">Packages</a>
+        <a href="#setmore" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne">Setmore Booking</a>
+        <a href="#enquiry" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne">Enquiry Form</a>
+        <a href="#faq" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne">FAQs</a>
+        <a href="#contact" class="mobile-link py-2 px-3 rounded hover:bg-espresso hover:text-champagne col-span-2">Contact &amp; Location</a>
+      </div>
+      <div class="pt-3 border-t champagne-border flex flex-wrap gap-2.5">
+        <a
+          href="#enquiry"
+          class="mobile-link flex-1 text-center py-2.5 px-4 rounded-sm bg-champagne text-obsidian text-xs font-semibold uppercase tracking-widest"
+        >
+          Book Appointment
+        </a>
+        <a
+          href="https://wa.me/919810408816"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex-1 text-center py-2.5 px-4 rounded-sm border border-champagne text-champagne text-xs font-semibold uppercase tracking-widest"
+        >
+          WhatsApp +91 98104 08816
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME HERO WITH BOOK APPOINTMENT CTA -->
+    <section class="relative min-h-[86vh] flex items-center overflow-hidden border-b champagne-border">
+      <img
+        src="https://velouraluxesalon.in/assets/hero/veloura-ai-frontpage.webp"
+        alt="Luxury black and champagne gold salon interior with illuminated mirrors and chandelier"
+        class="absolute inset-0 w-full h-full object-cover object-center opacity-55"
+      />
+      <div
+        class="absolute inset-0"
+        style="background: linear-gradient(90deg, rgba(11,10,9,0.94) 0%, rgba(11,10,9,0.76) 55%, rgba(11,10,9,0.42) 100%);"
+      ></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+        <div class="max-w-2xl reveal">
+          <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-champagne mb-4">
+            Sector 14, Gurugram &bull; Haryana, India
+          </p>
+          <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-medium leading-[1.04] text-ivory">
+            Refined Beauty &amp; Hair Craft in <span class="gold-gradient-text italic">Champagne Gold</span>
+          </h1>
+          <p class="mt-6 text-base sm:text-lg text-beige/90 leading-relaxed max-w-xl">
+            A calm, contemporary grooming and beauty destination in the heart of Sector 14, Gurugram—designed around precision cuts, luminous colour, restorative skin rituals, and poised event makeup.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a
+              href="#enquiry"
+              class="px-7 py-3.5 rounded-sm bg-champagne text-obsidian text-xs sm:text-sm font-semibold uppercase tracking-widest hover:bg-champagne-light transition shadow-gold"
+            >
+              Book Appointment
+            </a>
+            <a
+              href="#services"
+              class="px-6 py-3.5 rounded-sm border champagne-border bg-obsidian/70 text-ivory text-xs sm:text-sm font-medium uppercase tracking-widest hover:border-champagne hover:text-champagne transition"
+            >
+              Explore Services
+            </a>
+          </div>
+          <p class="mt-5 text-xs text-sand">
+            [Sample Concept Copy] Replaceable hero photography &bull; Direct WhatsApp booking &amp; Setmore integration ready.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT MIDAS STUDIO -->
+    <section id="about" class="py-20 lg:py-28 bg-charcoal border-b champagne-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 reveal">
+          <div class="media-zoom relative rounded-sm overflow-hidden border champagne-border shadow-panel bg-espresso">
+            <img
+              src="https://www.geetanjalisalon.com/wp-content/uploads/2026/06/ChatGPT-Image-Jul-2-2026-03_39_44-PM.png"
+              alt="Styled wavy brunette hair in a warm dimly lit salon setting"
+              class="w-full h-[420px] sm:h-[480px] object-cover"
+              loading="lazy"
+            />
+            <div class="p-4 bg-espresso/95 border-t champagne-border flex items-center justify-between text-xs text-beige">
+              <span>[Replaceable Salon Photo]</span>
+              <span class="text-champagne uppercase tracking-wider">Sector 14, Gurugram</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 reveal">
+          <p class="text-xs uppercase tracking-[0.25em] text-champagne mb-3">About Midas Studio</p>
+          <h2 class="font-display text-4xl sm:text-5xl text-ivory leading-tight">
+            Quiet Luxury, Thoughtful Consultation &amp; Modern Technique
+          </h2>
+          <p class="mt-5 text-beige/90 leading-relaxed">
+            [Sample Copy] Positioned in Sector 14, Gurugram, Midas Studio is envisioned as a serene retreat away from city rush. Every appointment begins with an unhurried consultation tailored to hair texture, facial balance, skin comfort, and daily routine.
+          </p>
+          <p class="mt-4 text-sand leading-relaxed">
+            [Sample Copy] Warm ivory and beige accents soften deep obsidian walls and champagne gold detailing, creating a private, unhurried environment for everyday upkeep as well as festive and bridal occasions.
+          </p>
+
+          <div class="mt-8 grid sm:grid-cols-3 gap-4">
+            <div class="p-4 rounded-sm bg-obsidian border champagne-border">
+              <div class="font-display text-2xl text-champagne">Bespoke</div>
+              <p class="text-xs text-beige/80 mt-1">[Sample Note] One-to-one styling &amp; shade matching</p>
+            </div>
+            <div class="p-4 rounded-sm bg-obsidian border champagne-border">
+              <div class="font-display text-2xl text-champagne">Hygiene First</div>
+              <p class="text-xs text-beige/80 mt-1">[Sample Note] Sanitized tools &amp; clean stations</p>
+            </div>
+            <div class="p-4 rounded-sm bg-obsidian border champagne-border">
+              <div class="font-display text-2xl text-champagne">Sector 14</div>
+              <p class="text-xs text-beige/80 mt-1">Accessible Gurugram neighbourhood location</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES WITH HD IMAGES AND EDITABLE DESCRIPTIONS -->
+    <section id="services" class="py-20 lg:py-28 bg-obsidian border-b champagne-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-champagne mb-2">Core Menu</p>
+            <h2 class="font-display text-4xl sm:text-5xl text-ivory">Signature Salon Services</h2>
+          </div>
+          <p class="text-xs sm:text-sm text-sand max-w-md">
+            Click any service description below to edit text live in your browser preview before handing off to the salon owner.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Service 1: Hair Styling -->
+          <article class="group rounded-sm bg-charcoal border champagne-border overflow-hidden flex flex-col reveal hover:border-champagne transition">
+            <div class="media-zoom h-56 overflow-hidden bg-espresso border-b champagne-border">
+              <img
+                src="https://www.geetanjalisalon.com/wp-content/uploads/2026/06/ChatGPT-Image-Jul-2-2026-03_39_44-PM.png"
+                alt="Soft blowout waves and glossy hair styling"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-display text-2xl text-ivory">Hair Styling</h3>
+                  <span class="text-[11px] uppercase tracking-wider text-champagne">[Sample]</span>
+                </div>
+                <p
+                  contenteditable="true"
+                  class="mt-3 text-sm text-beige/85 leading-relaxed"
+                  aria-label="Editable Hair Styling description"
+                >
+                  [Editable Sample] Smooth blowouts, soft waves, sleek finishes, and event updos crafted to hold natural movement without stiffness.
+                </p>
+              </div>
+              <a href="#enquiry" class="mt-5 inline-flex items-center text-xs uppercase tracking-widest text-champagne hover:text-champagne-light">
+                Request Styling &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 2: Haircuts -->
+          <article class="group rounded-sm bg-charcoal border champagne-border overflow-hidden flex flex-col reveal hover:border-champagne transition">
+            <div class="media-zoom h-56 overflow-hidden bg-espresso border-b champagne-border">
+              <img
+                src="https://velouraluxesalon.in/assets/hero/veloura-ai-frontpage.webp"
+                alt="Modern luxury salon station for precision haircuts"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-display text-2xl text-ivory">Haircuts</h3>
+                  <span class="text-[11px] uppercase tracking-wider text-champagne">[Sample]</span>
+                </div>
+                <p
+                  contenteditable="true"
+                  class="mt-3 text-sm text-beige/85 leading-relaxed"
+                  aria-label="Editable Haircuts description"
+                >
+                  [Editable Sample] Tailored crops, layered shapes, face-framing trims, and structured short cuts designed for easy everyday maintenance.
+                </p>
+              </div>
+              <a href="#enquiry" class="mt-5 inline-flex items-center text-xs uppercase tracking-widest text-champagne hover:text-champagne-light">
+                Book a Cut &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 3: Hair Colouring -->
+          <article class="group rounded-sm bg-charcoal border champagne-border overflow-hidden flex flex-col reveal hover:border-champagne transition">
+            <div class="media-zoom h-56 overflow-hidden bg-espresso border-b champagne-border">
+              <img
+                src="https://www.geetanjalisalon.com/wp-content/uploads/2026/06/ChatGPT-Image-Jul-2-2026-03_39_44-PM.png"
+                alt="Rich dimensional hair colour and gloss finish"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-display text-2xl text-ivory">Hair Colouring</h3>
+                  <span class="text-[11px] uppercase tracking-wider text-champagne">[Sample]</span>
+                </div>
+                <p
+                  contenteditable="true"
+                  class="mt-3 text-sm text-beige/85 leading-relaxed"
+                  aria-label="Editable Hair Colouring description"
+                >
+                  [Editable Sample] Seamless root touch-ups, dimensional highlights, balayage blends, and shine glosses balanced with conditioning care.
+                </p>
+              </div>
+              <a href="#enquiry" class="mt-5 inline-flex items-center text-xs uppercase tracking-widest text-champagne hover:text-champagne-light">
+                Schedule Colour &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 4: Skincare -->
+          <article class="group rounded-sm bg-charcoal border champagne-border overflow-hidden flex flex-col reveal hover:border-champagne transition">
+            <div class="media-zoom h-56 overflow-hidden bg-espresso border-b champagne-border">
+              <img
+                src="https://content.jdmagicbox.com/v2/comp/delhi/t6/011pxx11.xx11.230420081510.p4t6/catalogue/lakmitali-hair-and-makeup-beauty-salon-mehrauli-delhi-beauty-parlours-708wiskosr.jpg"
+                alt="Beauty studio showcase featuring skincare and glow treatments"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-display text-2xl text-ivory">Skincare</h3>
+                  <span class="text-[11px] uppercase tracking-wider text-champagne">[Sample]</span>
+                </div>
+                <p
+                  contenteditable="true"
+                  class="mt-3 text-sm text-beige/85 leading-relaxed"
+                  aria-label="Editable Skincare description"
+                >
+                  [Editable Sample] Deep-cleanse facials, hydration therapies, and soothing skin rituals chosen to match seasonal Gurugram weather.
+                </p>
+              </div>
+              <a href="#enquiry" class="mt-5 inline-flex items-center text-xs uppercase tracking-widest text-champagne hover:text-champagne-light">
+                Book Skincare &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 5: Makeup -->
+          <article class="group rounded-sm bg-charcoal border champagne-border overflow-hidden flex flex-col reveal hover:border-champagne transition">
+            <div class="media-zoom h-56 overflow-hidden bg-espresso border-b champagne-border">
+              <img
+                src="https://content.jdmagicbox.com/v2/comp/delhi/t6/011pxx11.xx11.230420081510.p4t6/catalogue/lakmitali-hair-and-makeup-beauty-salon-mehrauli-delhi-beauty-parlours-708wiskosr.jpg"
+                alt="Editorial and occasion makeup look displayed on studio facade"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-display text-2xl text-ivory">Makeup</h3>
+                  <span class="text-[11px] uppercase tracking-wider text-champagne">[Sample]</span>
+                </div>
+                <p
+                  contenteditable="true"
+                  class="mt-3 text-sm text-beige/85 leading-relaxed"
+                  aria-label="Editable Makeup description"
+                >
+                  [Editable Sample] Soft-focus daytime glow, evening party looks, and occasion makeup layered for natural skin finish and photograph clarity.
+                </p>
+              </div>
+              <a href="#enquiry" class="mt-5 inline-flex items-center text-xs uppercase tracking-widest text-champagne hover:text-champagne-light">
+                Book Makeup &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 6: Salon Interiors & Private Lounge -->
+          <article class="group rounded-sm bg-charcoal border champagne-border overflow-hidden flex flex-col reveal hover:border-champagne transition">
+            <div class="media-zoom h-56 overflow-hidden bg-espresso border-b champagne-border">
+              <img
+                src="https://velouraluxesalon.in/assets/hero/veloura-ai-frontpage.webp"
+                alt="Modern salon interior with chandelier and marble flooring"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-display text-2xl text-ivory">Salon Experience</h3>
+                  <span class="text-[11px] uppercase tracking-wider text-champagne">[Sample]</span>
+                </div>
+                <p
+                  contenteditable="true"
+                  class="mt-3 text-sm text-beige/85 leading-relaxed"
+                  aria-label="Editable Salon Experience description"
+                >
+                  [Editable Sample] Modern salon interiors with warm lighting, comfortable chairs, and calm pacing suited to solo visits or small group bookings.
+                </p>
+              </div>
+              <a href="#gallery" class="mt-5 inline-flex items-center text-xs uppercase tracking-widest text-champagne hover:text-champagne-light">
+                View Interiors &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HAIR AND BEAUTY SPECIALTIES -->
+    <section id="specialties" class="py-20 lg:py-28 bg-charcoal border-b champagne-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-xs uppercase tracking-[0.25em] text-champagne mb-2">Craft &amp; Focus</p>
+          <h2 class="font-display text-4xl sm:text-5xl text-ivory">Hair &amp; Beauty Specialties</h2>
+          <p class="mt-3 text-sm sm:text-base text-beige/85">
+            [Sample Specialties] Structured around wearable results, healthy hair and skin integrity, and clear pre-service shade or look planning.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-sm bg-obsidian border champagne-border reveal">
+            <span class="text-xs uppercase tracking-widest text-champagne">01 &bull; Hair</span>
+            <h3 class="font-display text-2xl text-ivory mt-2">Dimensional Colour &amp; Gloss</h3>
+            <p class="mt-2.5 text-sm text-beige/80 leading-relaxed">
+              [Sample] Soft ribbons, warm caramel tones, and corrective glosses aimed at natural grow-out.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-sm bg-obsidian border champagne-border reveal">
+            <span class="text-xs uppercase tracking-widest text-champagne">02 &bull; Hair</span>
+            <h3 class="font-display text-2xl text-ivory mt-2">Precision Cuts &amp; Blowouts</h3>
+            <p class="mt-2.5 text-sm text-beige/80 leading-relaxed">
+              [Sample] Balanced silhouettes and bouncy blow-dries tailored to fine, thick, wavy, or straight hair.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-sm bg-obsidian border champagne-border reveal">
+            <span class="text-xs uppercase tracking-widest text-champagne">03 &bull; Skin</span>
+            <h3 class="font-display text-2xl text-ivory mt-2">Barrier &amp; Glow Facials</h3>
+            <p class="mt-2.5 text-sm text-beige/80 leading-relaxed">
+              [Sample] Gentle resurfacing, deep moisture infusion, and calm massage for refreshed skin tone.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-sm bg-obsidian border champagne-border reveal">
+            <span class="text-xs uppercase tracking-widest text-champagne">04 &bull; Makeup</span>
+            <h3 class="font-display text-2xl text-ivory mt-2">Occasion &amp; Event Makeup</h3>
+            <p class="mt-2.5 text-sm text-beige/80 leading-relaxed">
+              [Sample] Luminous skin prep and clean eye or lip definition for celebrations, shoots, and family events.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. IMAGE GALLERY -->
+    <section id="gallery" class="py-20 lg:py-28 bg-obsidian border-b champagne-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-champagne mb-2">Visual Showcase</p>
+            <h2 class="font-display text-4xl sm:text-5xl text-ivory">Studio &amp; Look Gallery</h2>
+            <p class="mt-2 text-xs sm:text-sm text-sand">
+              [Replaceable Sample Gallery] Swap any placeholder photo URL with verified Midas Studio work before launch.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Gallery filter">
+            <button data-filter="all" class="gallery-filter active px-3.5 py-1.5 rounded-sm text-xs uppercase tracking-wider bg-champagne text-obsidian font-semibold">
+              All
+            </button>
+            <button data-filter="hair" class="gallery-filter px-3.5 py-1.5 rounded-sm text-xs uppercase tracking-wider border champagne-border text-beige hover:border-champagne">
+              Hair &amp; Colour
+            </button>
+            <button data-filter="beauty" class="gallery-filter px-3.5 py-1.5 rounded-sm text-xs uppercase tracking-wider border champagne-border text-beige hover:border-champagne">
+              Skin &amp; Makeup
+            </button>
+            <button data-filter="interior" class="gallery-filter px-3.5 py-1.5 rounded-sm text-xs uppercase tracking-wider border champagne-border text-beige hover:border-champagne">
+              Interiors
+            </button>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <figure data-category="interior" class="gallery-card media-zoom rounded-sm overflow-hidden bg-charcoal border champagne-border reveal">
+            <img
+              src="https://velouraluxesalon.in/assets/hero/veloura-ai-frontpage.webp"
+              alt="Champagne gold chandelier and black styling chairs inside a modern salon"
+              class="w-full h-64 object-cover"
+              loading="lazy"
+            />
+            <figcaption class="p-4 flex items-center justify-between text-xs">
+              <span class="text-ivory font-medium">Modern Salon Interior</span>
+              <span class="text-champagne">[Replaceable]</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="hair" class="gallery-card media-zoom rounded-sm overflow-hidden bg-charcoal border champagne-border reveal">
+            <img
+              src="https://www.geetanjalisalon.com/wp-content/uploads/2026/06/ChatGPT-Image-Jul-2-2026-03_39_44-PM.png"
+              alt="Soft layered waves and warm hair tone in salon lighting"
+              class="w-full h-64 object-cover"
+              loading="lazy"
+            />
+            <figcaption class="p-4 flex items-center justify-between text-xs">
+              <span class="text-ivory font-medium">Haircuts, Styling &amp; Colour</span>
+              <span class="text-champagne">[Replaceable]</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="beauty" class="gallery-card media-zoom rounded-sm overflow-hidden bg-charcoal border champagne-border reveal">
+            <img
+              src="https://content.jdmagicbox.com/v2/comp/delhi/t6/011pxx11.xx11.230420081510.p4t6/catalogue/lakmitali-hair-and-makeup-beauty-salon-mehrauli-delhi-beauty-parlours-708wiskosr.jpg"
+              alt="Beauty studio display featuring makeup and skincare looks"
+              class="w-full h-64 object-cover"
+              loading="lazy"
+            />
+            <figcaption class="p-4 flex items-center justify-between text-xs">
+              <span class="text-ivory font-medium">Skincare &amp; Makeup Showcase</span>
+              <span class="text-champagne">[Replaceable]</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PACKAGES AND OFFERS WITH EDITABLE PRICES -->
+    <section id="packages" class="py-20 lg:py-28 bg-charcoal border-b champagne-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-xs uppercase tracking-[0.25em] text-champagne mb-2">Curated Bundles</p>
+          <h2 class="font-display text-4xl sm:text-5xl text-ivory">Packages &amp; Sample Offers</h2>
+          <p class="mt-3 text-sm text-sand">
+            All prices below are <strong>clearly marked sample figures</strong>. Click any price or offer detail to edit directly in the preview.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7">
+          <!-- Package 1 -->
+          <div class="p-7 rounded-sm bg-obsidian border champagne-border flex flex-col justify-between reveal">
+            <div>
+              <span class="text-xs uppercase tracking-widest text-champagne">[Sample Offer]</span>
+              <h3 class="font-display text-3xl text-ivory mt-2">Refresh &amp; Gloss</h3>
+              <div class="mt-4 flex items-baseline gap-2">
+                <span
+                  contenteditable="true"
+                  class="font-display text-4xl text-champagne font-semibold"
+                  aria-label="Editable package price 1"
+                >₹2,999</span>
+                <span class="text-xs text-sand">[Sample Price]</span>
+              </div>
+              <ul
+                contenteditable="true"
+                class="mt-5 space-y-2.5 text-sm text-beige/85 list-disc pl-5"
+                aria-label="Editable package 1 inclusions"
+              >
+                <li>[Sample] Precision haircut &amp; style consultation</li>
+                <li>[Sample] Shine gloss or express hair spa</li>
+                <li>[Sample] Smooth blowout finish</li>
+              </ul>
+            </div>
+            <a
+              href="#enquiry"
+              class="mt-7 block text-center py-3 px-4 rounded-sm border border-champagne text-champagne text-xs font-semibold uppercase tracking-widest hover:bg-champagne hover:text-obsidian transition"
+            >
+              Enquire About Package
+            </a>
+          </div>
+
+          <!-- Package 2 (Featured) -->
+          <div class="p-7 rounded-sm bg-espresso border border-champagne flex flex-col justify-between shadow-gold reveal">
+            <div>
+              <span class="text-xs uppercase tracking-widest text-champagne-light">[Sample Featured Bundle]</span>
+              <h3 class="font-display text-3xl text-ivory mt-2">Radiance &amp; Glow Edit</h3>
+              <div class="mt-4 flex items-baseline gap-2">
+                <span
+                  contenteditable="true"
+                  class="font-display text-4xl text-champagne-light font-semibold"
+                  aria-label="Editable package price 2"
+                >₹5,499</span>
+                <span class="text-xs text-beige/80">[Sample Price]</span>
+              </div>
+              <ul
+                contenteditable="true"
+                class="mt-5 space-y-2.5 text-sm text-ivory/90 list-disc pl-5"
+                aria-label="Editable package 2 inclusions"
+              >
+                <li>[Sample] Hydrating &amp; brightening facial session</li>
+                <li>[Sample] Deep nourishment hair ritual</li>
+                <li>[Sample] Soft wave or sleek party styling</li>
+              </ul>
+            </div>
+            <a
+              href="#enquiry"
+              class="mt-7 block text-center py-3 px-4 rounded-sm bg-champagne text-obsidian text-xs font-semibold uppercase tracking-widest hover:bg-champagne-light transition"
+            >
+              Book This Offer
+            </a>
+          </div>
+
+          <!-- Package 3 -->
+          <div class="p-7 rounded-sm bg-obsidian border champagne-border flex flex-col justify-between reveal">
+            <div>
+              <span class="text-xs uppercase tracking-widest text-champagne">[Sample Occasion Bundle]</span>
+              <h3 class="font-display text-3xl text-ivory mt-2">Celebration Ready</h3>
+              <div class="mt-4 flex items-baseline gap-2">
+                <span
+                  contenteditable="true"
+                  class="font-display text-4xl text-champagne font-semibold"
+                  aria-label="Editable package price 3"
+                >₹8,999</span>
+                <span class="text-xs text-sand">[Sample Price]</span>
+              </div>
+              <ul
+                contenteditable="true"
+                class="mt-5 space-y-2.5 text-sm text-beige/85 list-disc pl-5"
+                aria-label="Editable package 3 inclusions"
+              >
+                <li>[Sample] Pre-event skin prep &amp; glow facial</li>
+                <li>[Sample] Occasion makeup application</li>
+                <li>[Sample] Styled updo or soft curl finish</li>
+              </ul>
+            </div>
+            <a
+              href="#enquiry"
+              class="mt-7 block text-center py-3 px-4 rounded-sm border border-champagne text-champagne text-xs font-semibold uppercase tracking-widest hover:bg-champagne hover:text-obsidian transition"
+            >
+              Request Celebration Slot
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EXISTING BOOKING OPTION SECTION (SETMORE PLACEHOLDER) -->
+    <section id="setmore" class="py-16 lg:py-20 bg-obsidian border-b champagne-border">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="p-7 sm:p-10 rounded-sm bg-charcoal border champagne-border flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-2xl">
+            <span class="text-xs uppercase tracking-[0.22em] text-champagne">
+              Existing Booking Option &bull; Setmore Placeholder
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl text-ivory">
+              Prefer Instant Slot Selection on Setmore?
+            </h2>
+            <p class="text-sm text-beige/85 leading-relaxed">
+              This section reserves a direct link slot for Midas Studio&rsquo;s verified Setmore booking page. No Setmore URL has been invented; paste the confirmed link in <code class="text-champagne">MIDAS_CONFIG.setmoreUrl</code> or the input below to test.
+            </p>
+            <div class="pt-2 flex flex-col sm:flex-row gap-2">
+              <input
+                id="setmorePreviewInput"
+                type="url"
+                placeholder="Paste verified Setmore booking URL here to preview..."
+                class="flex-1 px-3.5 py-2 rounded-sm bg-obsidian border champagne-border text-xs text-ivory placeholder:text-sand/70 focus:outline-none focus:border-champagne"
+              />
+              <button
+                id="applySetmoreBtn"
+                type="button"
+                class="px-4 py-2 rounded-sm border border-champagne text-champagne text-xs uppercase tracking-wider hover:bg-champagne hover:text-obsidian transition"
+              >
+                Update Link
+              </button>
+            </div>
+            <p id="setmoreStatusNote" class="text-xs text-sand">
+              Current placeholder value: <span id="currentSetmoreDisplay" class="text-champagne">REPLACE_WITH_VERIFIED_SETMORE_URL</span>
+            </p>
+          </div>
+
+          <div class="shrink-0">
+            <a
+              id="setmoreActionBtn"
+              href="#enquiry"
+              aria-disabled="true"
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-sm border border-champagne/60 bg-espresso text-champagne text-xs font-semibold uppercase tracking-widest hover:border-champagne hover:bg-champagne hover:text-obsidian transition"
+            >
+              Setmore Link Pending Verification
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. APPOINTMENT ENQUIRY FORM (WHATSAPP PRE-FILLED) -->
+    <section id="enquiry" class="py-20 lg:py-28 bg-charcoal border-b champagne-border">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center mb-10">
+          <p class="text-xs uppercase tracking-[0.25em] text-champagne mb-2">Direct Booking Request</p>
+          <h2 class="font-display text-4xl sm:text-5xl text-ivory">Appointment Enquiry</h2>
+          <p class="mt-3 text-sm sm:text-base text-beige/85 max-w-xl mx-auto">
+            Fill in your details below to open WhatsApp to <strong>+91 98104 08816</strong> with a pre-filled booking message, or contact us directly by email.
+          </p>
+        </div>
+
+        <form id="bookingForm" class="p-6 sm:p-10 rounded-sm bg-obsidian border champagne-border shadow-panel space-y-5" novalidate>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="clientName" class="block text-xs uppercase tracking-wider text-beige mb-2">
+                Full Name *
+              </label>
+              <input
+                id="clientName"
+                name="name"
+                type="text"
+                required
+                placeholder="Your name"
+                class="w-full px-4 py-3 rounded-sm bg-charcoal border champagne-border text-sm text-ivory placeholder:text-sand/60 focus:outline-none focus:border-champagne"
+              />
+            </div>
+
+            <div>
+              <label for="clientMobile" class="block text-xs uppercase tracking-wider text-beige mb-2">
+                Mobile Number *
+              </label>
+              <input
+                id="clientMobile"
+                name="mobile"
+                type="tel"
+                required
+                placeholder="+91 98XXX XXXXX"
+                class="w-full px-4 py-3 rounded-sm bg-charcoal border champagne-border text-sm text-ivory placeholder:text-sand/60 focus:outline-none focus:border-champagne"
+              />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-5">
+            <div>
+              <label for="serviceSelect" class="block text-xs uppercase tracking-wider text-beige mb-2">
+                Service *
+              </label>
+              <select
+                id="serviceSelect"
+                name="service"
+                required
+                class="w-full px-4 py-3 rounded-sm bg-charcoal border champagne-border text-sm text-ivory focus:outline-none focus:border-champagne"
+              >
+                <option value="Hair Styling">Hair Styling</option>
+                <option value="Haircuts">Haircuts</option>
+                <option value="Hair Colouring">Hair Colouring</option>
+                <option value="Skincare">Skincare</option>
+                <option value="Makeup">Makeup</option>
+                <option value="Packages & Offers">Packages &amp; Offers</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="preferredDate" class="block text-xs uppercase tracking-wider text-beige mb-2">
+                Preferred Date *
+              </label>
+              <input
+                id="preferredDate"
+                name="date"
+                type="date"
+                required
+                class="w-full px-4 py-3 rounded-sm bg-charcoal border champagne-border text-sm text-ivory focus:outline-none focus:border-champagne"
+              />
+            </div>
+
+            <div>
+              <label for="preferredTime" class="block text-xs uppercase tracking-wider text-beige mb-2">
+                Preferred Time *
+              </label>
+              <input
+                id="preferredTime"
+                name="time"
+                type="time"
+                required
+                class="w-full px-4 py-3 rounded-sm bg-charcoal border champagne-border text-sm text-ivory focus:outline-none focus:border-champagne"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="clientMessage" class="block text-xs uppercase tracking-wider text-beige mb-2">
+              Message / Notes
+            </label>
+            <textarea
+              id="clientMessage"
+              name="message"
+              rows="3"
+              placeholder="Share hair length, shade preference, occasion details, or questions..."
+              class="w-full px-4 py-3 rounded-sm bg-charcoal border champagne-border text-sm text-ivory placeholder:text-sand/60 focus:outline-none focus:border-champagne"
+            ></textarea>
+          </div>
+
+          <p id="formFeedback" class="text-xs text-champagne min-h-[1.25rem]" role="status"></p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 pt-2">
+            <button
+              type="submit"
+              class="px-7 py-3.5 rounded-sm bg-champagne text-obsidian text-xs font-semibold uppercase tracking-widest hover:bg-champagne-light transition shadow-gold cursor-pointer"
+            >
+              Send via WhatsApp (+91 98104 08816)
+            </button>
+
+            <a
+              href="mailto:midasstudio14@gmail.com?subject=Appointment%20Enquiry%20-%20Midas%20Studio%20Sector%2014%20Gurugram"
+              class="px-5 py-3.5 rounded-sm border champagne-border text-center text-xs uppercase tracking-widest text-beige hover:border-champagne hover:text-champagne transition"
+            >
+              Email midasstudio14@gmail.com
+            </a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 9. FAQS -->
+    <section id="faq" class="py-20 lg:py-28 bg-obsidian border-b champagne-border">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 reveal">
+          <p class="text-xs uppercase tracking-[0.25em] text-champagne mb-2">Helpful Answers</p>
+          <h2 class="font-display text-4xl sm:text-5xl text-ivory">Frequently Asked Questions</h2>
+          <p class="mt-2 text-xs text-sand">[Sample FAQs] Confirm exact studio policies and timings with Midas Studio before going live.</p>
+        </div>
+
+        <div class="space-y-3">
+          <div class="faq-item rounded-sm bg-charcoal border champagne-border reveal" data-open="true">
+            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+              <span class="font-display text-xl text-ivory">How do I request an appointment with Midas Studio?</span>
+              <span class="faq-icon text-champagne text-2xl leading-none">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-beige/85 leading-relaxed">
+                You can submit the enquiry form above to open WhatsApp with your details pre-filled for <strong>+91 98104 08816</strong>, email <strong>midasstudio14@gmail.com</strong>, or use the verified Setmore link once added.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item rounded-sm bg-charcoal border champagne-border reveal" data-open="false">
+            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+              <span class="font-display text-xl text-ivory">Are the listed prices and packages final?</span>
+              <span class="faq-icon text-champagne text-2xl leading-none">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-beige/85 leading-relaxed">
+                No—every price and offer shown in this concept is marked as sample placeholder pricing for presentation and can be updated freely before publishing.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item rounded-sm bg-charcoal border champagne-border reveal" data-open="false">
+            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+              <span class="font-display text-xl text-ivory">Can I discuss hair colour or makeup looks before booking?</span>
+              <span class="faq-icon text-champagne text-2xl leading-none">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-beige/85 leading-relaxed">
+                [Sample Answer] Yes. Include your hair history, current shade, or occasion notes in the enquiry form message so the studio team can plan time and product selection.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item rounded-sm bg-charcoal border champagne-border reveal" data-open="false">
+            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between gap-4">
+              <span class="font-display text-xl text-ivory">Where is the salon located?</span>
+              <span class="faq-icon text-champagne text-2xl leading-none">+</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-beige/85 leading-relaxed">
+                The studio is located in <strong>Sector 14, Gurugram, Haryana, India</strong>. Exact street/unit details and daily opening hours can be confirmed directly with the owner.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CONTACT AND LOCATION SECTION -->
+    <section id="contact" class="py-20 lg:py-28 bg-charcoal border-b champagne-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-6 space-y-6 reveal">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-champagne mb-2">Visit &amp; Reach Out</p>
+            <h2 class="font-display text-4xl sm:text-5xl text-ivory">Contact &amp; Location</h2>
+          </div>
+
+          <div class="space-y-4 text-sm text-beige/90">
+            <div class="p-4 rounded-sm bg-obsidian border champagne-border">
+              <p class="text-xs uppercase tracking-wider text-champagne">Location</p>
+              <p class="mt-1 text-ivory font-medium">Midas Studio, Sector 14, Gurugram, Haryana, India</p>
+              <p class="text-xs text-sand mt-1">[Placeholder] Add exact plot/market/floor address &amp; verified operating hours upon owner approval.</p>
+            </div>
+
+            <div class="p-4 rounded-sm bg-obsidian border champagne-border">
+              <p class="text-xs uppercase tracking-wider text-champagne">WhatsApp Contact</p>
+              <a href="https://wa.me/919810408816" target="_blank" rel="noopener noreferrer" class="mt-1 inline-block text-ivory hover:text-champagne font-medium">
+                +91 98104 08816
+              </a>
+            </div>
+
+            <div class="p-4 rounded-sm bg-obsidian border champagne-border">
+              <p class="text-xs uppercase tracking-wider text-champagne">Email Contact</p>
+              <a href="mailto:midasstudio14@gmail.com" class="mt-1 inline-block text-ivory hover:text-champagne font-medium">
+                midasstudio14@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <a
+              href="https://wa.me/919810408816"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-5 py-3 rounded-sm bg-champagne text-obsidian text-xs font-semibold uppercase tracking-widest hover:bg-champagne-light transition"
+            >
+              Chat on WhatsApp
+            </a>
+            <a
+              href="mailto:midasstudio14@gmail.com"
+              class="px-5 py-3 rounded-sm border border-champagne text-champagne text-xs font-semibold uppercase tracking-widest hover:bg-champagne hover:text-obsidian transition"
+            >
+              Send Email
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 reveal">
+          <div class="rounded-sm overflow-hidden border champagne-border bg-obsidian shadow-panel">
+            <iframe
+              title="Map of Sector 14, Gurugram, Haryana"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=77.032%2C28.472%2C77.056%2C28.490&layer=mapnik"
+              class="w-full h-80 sm:h-96 border-0"
+              loading="lazy"
+            ></iframe>
+            <div class="p-4 bg-espresso border-t champagne-border flex flex-wrap items-center justify-between gap-2 text-xs text-beige">
+              <span>Sector 14, Gurugram, Haryana</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Sector+14+Gurugram+Haryana+India"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-champagne hover:underline uppercase tracking-wider"
+              >
+                Open in Google Maps &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. PREMIUM FOOTER -->
+  <footer class="bg-obsidian py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 pb-10 border-b champagne-border">
+        <div>
+          <span class="font-display text-3xl tracking-[0.14em] uppercase gold-gradient-text font-semibold">
+            Midas Studio
+          </span>
+          <p class="mt-3 text-sm text-beige/80 max-w-xs">
+            Sector 14, Gurugram, Haryana, India. Editorial salon website concept crafted in black, ivory, beige, and champagne gold.
+          </p>
+        </div>
+
+        <div class="text-sm space-y-2 text-beige/85">
+          <p class="text-xs uppercase tracking-widest text-champagne mb-3">Quick Links</p>
+          <div class="grid grid-cols-2 gap-1.5">
+            <a href="#about" class="hover:text-champagne">About</a>
+            <a href="#services" class="hover:text-champagne">Services</a>
+            <a href="#specialties" class="hover:text-champagne">Specialties</a>
+            <a href="#gallery" class="hover:text-champagne">Gallery</a>
+            <a href="#packages" class="hover:text-champagne">Packages</a>
+            <a href="#enquiry" class="hover:text-champagne">Book Appointment</a>
+            <a href="#faq" class="hover:text-champagne">FAQs</a>
+            <a href="#contact" class="hover:text-champagne">Contact</a>
+          </div>
+        </div>
+
+        <div class="text-sm space-y-2 text-beige/85">
+          <p class="text-xs uppercase tracking-widest text-champagne mb-3">Direct Channels</p>
+          <p>WhatsApp: <a href="https://wa.me/919810408816" target="_blank" rel="noopener noreferrer" class="text-ivory hover:text-champagne">+91 98104 08816</a></p>
+          <p>Email: <a href="mailto:midasstudio14@gmail.com" class="text-ivory hover:text-champagne">midasstudio14@gmail.com</a></p>
+          <p class="text-xs text-sand pt-1">Sample concept layout &mdash; verify all final details before launch.</p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-sand">
+        <p>&copy; <span id="yearNow"></span> Midas Studio Concept. All rights reserved.</p>
+        <a href="#top" class="text-champagne hover:underline uppercase tracking-wider">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (+91 98104 08816) -->
+  <a
+    href="https://wa.me/919810408816?text=Hello%20Midas%20Studio%20(Sector%2014%2C%20Gurugram)%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp with Midas Studio at +91 98104 08816"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-champagne text-obsidian text-xs font-semibold uppercase tracking-wider shadow-gold hover:bg-champagne-light transition"
+  >
+    <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.78 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.51-8.4zm-8.46 18.33h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.9 9.9zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z" />
+    </svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <script>
+    document.getElementById("yearNow").textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const menuIconOpen = document.getElementById("menuIconOpen");
+    const menuIconClose = document.getElementById("menuIconClose");
+
+    mobileMenuBtn.addEventListener("click", () => {
+      const isHidden = mobileMenu.classList.toggle("hidden");
+      mobileMenuBtn.setAttribute("aria-expanded", String(!isHidden));
+      menuIconOpen.classList.toggle("hidden", !isHidden);
+      menuIconClose.classList.toggle("hidden", isHidden);
+    });
+
+    document.querySelectorAll(".mobile-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+        menuIconOpen.classList.remove("hidden");
+        menuIconClose.classList.add("hidden");
+      });
+    });
+
+    // Scroll Reveal Animations
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    // Gallery Category Filter
+    const filterButtons = document.querySelectorAll(".gallery-filter");
+    const galleryCards = document.querySelectorAll(".gallery-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach((b) => {
+          b.classList.remove("active", "bg-champagne", "text-obsidian", "font-semibold");
+          b.classList.add("border", "champagne-border", "text-beige");
+        });
+        btn.classList.add("active", "bg-champagne", "text-obsidian", "font-semibold");
+        btn.classList.remove("border", "champagne-border", "text-beige");
+
+        galleryCards.forEach((card) => {
+          const matches = filter === "all" || card.dataset.category === filter;
+          card.classList.toggle("hidden", !matches);
+        });
+      });
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll(".faq-toggle").forEach((toggle) => {
+      toggle.addEventListener("click", () => {
+        const item = toggle.closest(".faq-item");
+        const isOpen = item.getAttribute("data-open") === "true";
+        item.setAttribute("data-open", String(!isOpen));
+      });
+    });
+
+    // Setmore Link Preview Updater (No invented Setmore URL)
+    const setmoreInput = document.getElementById("setmorePreviewInput");
+    const applySetmoreBtn = document.getElementById("applySetmoreBtn");
+    const currentSetmoreDisplay = document.getElementById("currentSetmoreDisplay");
+    const setmoreActionBtn = document.getElementById("setmoreActionBtn");
+    const setmoreStatusNote = document.getElementById("setmoreStatusNote");
+
+    applySetmoreBtn.addEventListener("click", () => {
+      const candidate = setmoreInput.value.trim();
+      if (!candidate) {
+        setmoreStatusNote.textContent = "Please paste a verified Setmore URL first; no placeholder link was invented.";
+        return;
+      }
+      try {
+        const parsed = new URL(candidate);
+        if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
+          throw new Error("Invalid protocol");
+        }
+        MIDAS_CONFIG.setmoreUrl = parsed.href;
+        currentSetmoreDisplay.textContent = parsed.href;
+        setmoreActionBtn.href = parsed.href;
+        setmoreActionBtn.target = "_blank";
+        setmoreActionBtn.rel = "noopener noreferrer";
+        setmoreActionBtn.removeAttribute("aria-disabled");
+        setmoreActionBtn.textContent = "Open Verified Setmore Booking";
+        setmoreStatusNote.textContent = "Preview link updated for this session.";
+      } catch {
+        setmoreStatusNote.textContent = "Enter a valid full http(s) URL (for example, your confirmed Setmore booking page).";
+      }
+    });
+
+    // Appointment Enquiry Form -> Pre-filled WhatsApp Link
+    const bookingForm = document.getElementById("bookingForm");
+    const formFeedback = document.getElementById("formFeedback");
+
+    bookingForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const mobile = document.getElementById("clientMobile").value.trim();
+      const service = document.getElementById("serviceSelect").value;
+      const date = document.getElementById("preferredDate").value;
+      const time = document.getElementById("preferredTime").value;
+      const message = document.getElementById("clientMessage").value.trim();
+
+      if (!name || !mobile || !date || !time) {
+        formFeedback.textContent = "Please complete Name, Mobile Number, Preferred Date, and Preferred Time.";
+        return;
+      }
+
+      const textLines = [
+        "Hello Midas Studio (Sector 14, Gurugram), I would like to request an appointment:",
+        `Name: ${name}`,
+        `Mobile: ${mobile}`,
+        `Service: ${service}`,
+        `Preferred Date: ${date}`,
+        `Preferred Time: ${time}`,
+        `Notes: ${message || "None"}`
+      ];
+
+      const waUrl = `https://wa.me/${MIDAS_CONFIG.whatsappNumber}?text=${encodeURIComponent(textLines.join("\n"))}`;
+      formFeedback.textContent = "Opening WhatsApp with your pre-filled booking enquiry...";
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
+</html>
